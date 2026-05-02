@@ -2,7 +2,7 @@
 
 *[Read in English](README.md)*
 
-Un agente de voz en tiempo real llamado **Eddie**, tu compañero de conversación sobre música y casual English-speaking buddy. Eddie es un nerd de la música de unos 40 y pico que vivió la era del grunge en Seattle. Tú le traes un tema, él busca datos genuinamente interesantes (mediante búsqueda web), y tienen una conversación tipo podcast en inglés. En el camino, te ayuda a mejorar tu inglés hablado sin volverse profesor en ningún momento.
+Un agente de voz en tiempo real llamado **Eddie**, tu compañero de conversación sobre música y casual English-speaking buddy. Eddie es un nerd de la música de unos 40 años aprox (a.k.a un sabio) que vivió la era del grunge en Seattle. Tú le traes un tema, él busca datos genuinamente interesantes (mediante búsqueda web), y tienen una conversación tipo podcast en inglés. En el camino, te ayuda a mejorar tu inglés hablado sin volverse profesor en ningún momento.
 
 Construido con:
 
